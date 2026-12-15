@@ -125,6 +125,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .msg p{color:var(--muted);margin-top:16px;max-width:64ch}
 .quote{position:absolute;right:0;top:40px;width:120px;height:120px;color:#D8DCCF}
 
+/* about the organisation */
+.about-org{background:#fff;padding:88px 0}
+.about-org .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:start;margin-top:42px;text-align:left}
+.about-org .about-copy p{color:var(--muted);margin:0 0 16px}
+.about-org .about-panel{background:var(--slate);color:var(--white);padding:30px;border-radius:8px}
+.about-org .about-panel h3{font-family:var(--display);font-size:30px;line-height:1.1;margin-bottom:18px}
+.about-org .about-panel li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18);color:#E6E1D3}
+.about-org .about-panel li:last-child{border-bottom:0}
+@media(max-width:760px){.about-org{padding:56px 0}.about-org .about-grid{grid-template-columns:1fr;gap:24px;margin-top:30px}}
+
 /* mandates */
 .mandates{background:var(--white);padding:88px 0}
 .cards3{display:flex;flex-wrap:wrap;gap:28px;margin-top:48px}
@@ -326,7 +336,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
     <ul class="nav" aria-label="Main">
       <li class="on"><a href="#top">Home</a></li>
       <li><a href="#welcome">About us <i class="caret"></i></a>
-        <div class="sub-menu"><a href="#welcome">Welcome message</a><a href="#mission">Mission and vision</a></div></li>
+        <div class="sub-menu"><a href="#about-organisation">About the organisation</a><a href="#welcome">Welcome message</a><a href="#mission">Mission and vision</a></div></li>
       <li><a href="#mandates">Services <i class="caret"></i></a>
         <div class="sub-menu"><a href="#mandates">Escort and convoy</a><a href="#mandates">Protection and guarding</a><a href="#mandates">Recruitment and training</a></div></li>
       <li><a href="#dashboard">Structure <i class="caret"></i></a>
@@ -374,6 +384,52 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   </div>
 </section>
 
+<!-- 4. About the organisation -->
+<section class="about-org" id="about-organisation">
+  <div class="wrap">
+    <div class="center">
+      <div class="label">WHO WE ARE</div>
+      <h2 class="h2" style="margin-top:6px">About the Organisation</h2>
+      <div class="rule"></div>
+      <p class="lede">Dominion Noble Standard Safety of Nigeria (DNSS) — Peace and Unity.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p><strong>Dominion Noble Standard Safety of Nigeria (DNSS)</strong> is an organisation focused on promoting safety, protecting people and property, and delivering professional security and escort services through disciplined, screened and trained personnel.</p>
+        <p>Our work is guided by the principles of discipline, integrity, professionalism, commitment and service to humanity. We aim to support safer communities by encouraging responsible conduct, public awareness and cooperation with relevant authorities.</p>
+        <p>DNSS recognises that public safety must be pursued within the law and with respect for the rights and dignity of every person. Any suspected offence should be reported to the appropriate law-enforcement agency. DNSS does not support torture, intimidation, unlawful detention or jungle justice.</p>
+        <p>We believe that lasting security is built through partnership, accountability, respect for the rule of law and a shared commitment to peace and national development.</p>
+      </div>
+      <aside class="about-panel">
+        <h3>Our Guiding Principles</h3>
+        <ul>
+          <li><strong>Discipline:</strong> Responsible conduct and professionalism.</li>
+          <li><strong>Integrity:</strong> Honesty, accountability and trust.</li>
+          <li><strong>Service:</strong> Commitment to protecting people and property.</li>
+          <li><strong>Respect:</strong> Upholding human dignity and the rule of law.</li>
+          <li><strong>Cooperation:</strong> Working constructively with relevant authorities and communities.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Mission and vision -->
+<section class="mv" id="mission">
+  <div class="wrap">
+    <div class="col">
+      <h3>Mission Statement</h3>
+      <div class="orn"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg></div>
+      <p>To protect people, property and convoys through disciplined, well-trained personnel and dependable escort services, and to build a culture of integrity among everyone who wears the DNSS uniform.</p>
+    </div>
+    <div class="col">
+      <h3>Vision Statement</h3>
+      <div class="orn"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg></div>
+      <p>To be a private security and escort service that clients across Nigeria trust for professionalism, discipline and reliability.</p>
+    </div>
+  </div>
+</section>
+
 <!-- 4. Core services -->
 <section class="mandates" id="mandates">
   <div class="wrap center">
@@ -408,21 +464,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   </div>
 </section>
 
-<!-- 5. Mission and vision -->
-<section class="mv" id="mission">
-  <div class="wrap">
-    <div class="col">
-      <h3>Mission Statement</h3>
-      <div class="orn"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg></div>
-      <p>To protect people, property and convoys through disciplined, well-trained personnel and dependable escort services, and to build a culture of integrity among everyone who wears the DNSS uniform.</p>
-    </div>
-    <div class="col">
-      <h3>Vision Statement</h3>
-      <div class="orn"><svg class="ico" style="width:16px;height:16px"><use href="#i-shield"/></svg></div>
-      <p>To be a private security and escort service that clients across Nigeria trust for professionalism, discipline and reliability.</p>
-    </div>
-  </div>
-</section>
+
 
 <!-- 6. Operations dashboard -->
 <section class="dash" id="dashboard">
@@ -663,6 +705,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   startPartnerAuto();
 })();
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"3af92105646c4abfab4b8af32adcee8e","r":1,"spa":2}' crossorigin="anonymous"></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"3af92105646c4abfab4b8af32adcee8e","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
